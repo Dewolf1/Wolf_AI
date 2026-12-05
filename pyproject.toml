@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wolf-ai"
+version = "0.2.0"
+description = "Voice-first Fintech & Personal AI Assistant with Hybrid RAG, ONNX Tool Routing, Guardrails, and Evaluation Harness"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "livekit-agents",
+    "livekit-plugins-google",
+    "livekit-plugins-silero",
+    "livekit-plugins-noise-cancellation",
+    "livekit-plugins-openai",
+    "google-genai",
+    "qdrant-client",
+    "onnxruntime",
+    "numpy",
+    "rank-bm25",
+    "scikit-learn",
+    "mem0ai",
+    "duckduckgo-search",
+    "langchain-community",
+    "langchain-text-splitters",
+    "pydantic",
+    "python-dotenv",
+    "requests",
+    "wikipedia",
+    "rich",
+    "typer",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.8",
+]
+
+[tool.setuptools.packages.find]
+include = ["wolf_ai*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["wolf_ai", "eval", "training", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+ignore = ["E501"]

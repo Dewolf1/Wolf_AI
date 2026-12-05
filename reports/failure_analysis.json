@@ -1,0 +1,38 @@
+{
+  "total_turns": 4,
+  "error_count": 0,
+  "ungrounded_count": 0,
+  "abstained_count": 1,
+  "cache_hits": 0,
+  "pii_scrubbed_turns": 1,
+  "route_distribution": {
+    "fintech_rag": 4
+  },
+  "worst_failures": [],
+  "slowest_turns": [
+    {
+      "turn_id": "e7a7d1641d77",
+      "query": "My VPA is [REDACTED_UPI_ID], what is T+1 reversal compensation?",
+      "total_ms": 4.278,
+      "route": "fintech_rag"
+    },
+    {
+      "turn_id": "34e0b1daf0d7",
+      "query": "What is the UPI Lite per transaction limit?",
+      "total_ms": 4.111,
+      "route": "fintech_rag"
+    },
+    {
+      "turn_id": "fdc515eeece8",
+      "query": "what is u p i light per transaction limit",
+      "total_ms": 4.052,
+      "route": "fintech_rag"
+    },
+    {
+      "turn_id": "f585dc021834",
+      "query": "Does NPCI allow Bitcoin mining in UPI Lite?",
+      "total_ms": 3.562,
+      "route": "fintech_rag"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Environments and secrets
+.env
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Gravitas session state and receipts
+.gravitas/
+
+# Runtime logs and local vector/cache/memory artifacts
+logs/
+data/vector_store/
+data/memory_store/
+data/cache/
+*.db
+*.sqlite
+skills-lock.json

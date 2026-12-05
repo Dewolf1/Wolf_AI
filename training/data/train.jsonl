@@ -1,0 +1,346 @@
+{"text": "what is the daily first time upi cooling period limit", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is the daily upi global limit", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is the daily star 99 hash ussd limit", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is the daily wrong account credit limit", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "explain upi 123pay rules according to npci", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "explain t+1 reversal rules according to npci", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "explain t+1 reversal rules according to npc i", "intent": "fintech_rag", "split": "train", "noisy": "true"}
+{"text": "explain rupay credit card on upi rules according to npci", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "explain imps and neft rules according to npci", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "explain imps and neft rules according to npc i", "intent": "fintech_rag", "split": "train", "noisy": "true"}
+{"text": "how does upi 123pay work in india", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how does t+1 reversal work in india", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how does rupay credit card on upi work in india", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how does imps and neft work in india", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "tell me about upi autopay charges and limits", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "tell me about upi 123pay charges and limits", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "tell me about u p i 123pay charges and limits", "intent": "fintech_rag", "split": "train", "noisy": "true"}
+{"text": "tell me about t+1 reversal charges and limits", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "tell me about rupay credit card on upi charges and limits", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what happens if upi 123pay fails", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what happens if t+1 reversal fails", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what happens if rupay credit card on upi fails", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what happens if imps and neft fails", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "can i use upi lite without internet", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "can i use upi autopay without internet", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "can i use upi 123pay without internet", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "can i use t+1 reversal without internet", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "is upi pin required for imps and neft", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "is upi pin required for rtgs", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "is u p i pin required for rtgs", "intent": "fintech_rag", "split": "train", "noisy": "true"}
+{"text": "is upi pin required for collect request", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "is upi pin required for first time upi cooling period", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "is u p i pin required for first time upi cooling period", "intent": "fintech_rag", "split": "train", "noisy": "true"}
+{"text": "how many days for upi global refund", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how many days for star 99 hash ussd refund", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how many days for wrong account credit refund", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how many days for screen sharing fraud refund", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is the penalty for delayed imps and neft", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is the penalty for delayed rtgs", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is the penalty for delayed collect request", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is the penalty for delayed first time upi cooling period", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is the penalty for delayed first time u p i cooling period", "intent": "fintech_rag", "split": "train", "noisy": "true"}
+{"text": "how to escalate imps and neft complaint", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how to escalate rtgs complaint", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how to escalate collect request complaint", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how to escalate first time upi cooling period complaint", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how to escalate first time u p i cooling period complaint", "intent": "fintech_rag", "split": "train", "noisy": "true"}
+{"text": "u p i light limit per transaction", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "npc i rules for upi lite", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "npc i rules for upi autopay", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "npc i rules for upi auto pay", "intent": "fintech_rag", "split": "train", "noisy": "true"}
+{"text": "npc i rules for upi 123pay", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "npc i rules for t+1 reversal", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is t+1 reversal maximum amount", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is rupay credit card on upi maximum amount", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is rupay credit card on u p i maximum amount", "intent": "fintech_rag", "split": "train", "noisy": "true"}
+{"text": "what is imps and neft maximum amount", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is rtgs maximum amount", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "explain difference between upi p2p", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "explain difference between upi lite", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "explain difference between upi autopay", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "explain difference between upi 123pay", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "explain difference between u p i 123pay", "intent": "fintech_rag", "split": "train", "noisy": "true"}
+{"text": "how to disable rtgs and get balance back", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how to disable collect request and get balance back", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how to disable first time upi cooling period and get balance back", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how to disable upi global and get balance back", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "is upi lite allowed on rupay credit card", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "is upi autopay allowed on rupay credit card", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "is upi auto pay allowed on rupay credit card", "intent": "fintech_rag", "split": "train", "noisy": "true"}
+{"text": "is upi 123pay allowed on rupay credit card", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "is t+1 reversal allowed on rupay credit card", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "tell me rbi tat rule for mandate pre debit alert", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "tell me rbi tat rule for upi p2p", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "tell me rbi tat rule for upi lite", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "tell me rbi tat rule for upi autopay", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "tell me rbi tat rule for upi auto pay", "intent": "fintech_rag", "split": "train", "noisy": "true"}
+{"text": "what is the cooling period for upi autopay", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is the cooling period for upi 123pay", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is the cooling period for u p i 123pay", "intent": "fintech_rag", "split": "train", "noisy": "true"}
+{"text": "what is the cooling period for t+1 reversal", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "what is the cooling period for rupay credit card on upi", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how to revoke rtgs mandate", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how to revoke collect request mandate", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how to revoke first time upi cooling period mandate", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how to revoke upi global mandate", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "how to revoke u p i global mandate", "intent": "fintech_rag", "split": "train", "noisy": "true"}
+{"text": "is pre debit notification required for upi global", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "is pre debit notification required for star 99 hash ussd", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "is pre debit notification required for wrong account credit", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "is pre debit notification required for screen sharing fraud", "intent": "fintech_rag", "split": "train", "noisy": "false"}
+{"text": "search the web for solar eclipse", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "search the web for renaissance art", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "search the web for mount everest", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "search the web for quantum mechanics", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "look up marie curie online", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "look up apollo 11 online", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "look up great barrier reef online", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "look up python programming language online", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "who is quantum mechanics", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "who is photosynthesis", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "who is eiffel tower", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "who is marie curie", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "what is the history of python programming language", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "what is the history of solar eclipse", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "what is the history of renaissance art", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "what is the history of mount everest", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "find latest news about apollo 11", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "find latest news about great barrier reef", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "find latest news about python programming language", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "find latest news about solar eclipse", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "tell me facts about photosynthesis", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "tell me facts about eiffel tower", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "tell me facts about marie curie", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "tell me facts about apollo 11", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "google eiffel tower for me", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "google marie curie for me", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "google apollo 11 for me", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "google great barrier reef for me", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "search duckduckgo for apollo 11", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "search duckduckgo for great barrier reef", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "search duckduckgo for python programming language", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "search duckduckgo for solar eclipse", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "explain python programming language from wikipedia", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "explain solar eclipse from wikipedia", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "explain renaissance art from wikipedia", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "explain mount everest from wikipedia", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "what caused python programming language", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "what caused solar eclipse", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "what caused renaissance art", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "what caused mount everest", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "give me details on mount everest", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "give me details on quantum mechanics", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "give me details on photosynthesis", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "give me details on eiffel tower", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "find information about renaissance art", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "find information about mount everest", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "find information about quantum mechanics", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "find information about photosynthesis", "intent": "web_search", "split": "train", "noisy": "false"}
+{"text": "what is the weather in chennai", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "what is the weather in hyderabad", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "what is the whether in hyderabad", "intent": "get_weather", "split": "train", "noisy": "true"}
+{"text": "what is the weather in mumbai", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "what is the weather in delhi", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "what is the whether in delhi", "intent": "get_weather", "split": "train", "noisy": "true"}
+{"text": "current temperature in hyderabad", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "current temperature in mumbai", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "current temperature in delhi", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "current temperature in bengaluru", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "how hot is it in pune right now", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "how hot is it in jaipur right now", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "how hot is it in chennai right now", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "how hot is it in hyderabad right now", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "tell me the forecast for chennai", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "tell me the forecast for hyderabad", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "tell me the forecast for mumbai", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "tell me the forecast for delhi", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "is it raining in bengaluru", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "is it raining in pune", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "is it raining in jaipur", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "is it raining in chennai", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "check temperature of bengaluru", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "check temperature of pune", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "check temperature of jaipur", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "check temperature of chennai", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "weather update for pune", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "weather update for jaipur", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "weather update for chennai", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "weather update for hyderabad", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "whats the climate like today in jaipur", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "whats the climate like today in chennai", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "whats the climate like today in hyderabad", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "whats the climate like today in mumbai", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "degrees celsius in bengaluru", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "degrees celsius in pune", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "degrees celsius in jaipur", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "degrees celsius in chennai", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "is chennai sunny or cloudy today", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "is hyderabad sunny or cloudy today", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "is mumbai sunny or cloudy today", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "is delhi sunny or cloudy today", "intent": "get_weather", "split": "train", "noisy": "false"}
+{"text": "open rbi.org.in", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "open docs.python.org", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "open github.com", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "open stackoverflow.com", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "go to stackoverflow.com", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "go to npci.org.in", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "go to rbi.org.in", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "go to docs.python.org", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "launch website github.com", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "launch website stackoverflow.com", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "launch website npci.org.in", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "launch website rbi.org.in", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "open npci.org.in in a new tab", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "open rbi.org.in in a new tab", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "open docs.python.org in a new tab", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "open github.com in a new tab", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "navigate to docs.python.org", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "navigate to github.com", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "navigate to stackoverflow.com", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "navigate to npci.org.in", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "pull up rbi.org.in in my browser", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "pull up docs.python.org in my browser", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "pull up github.com in my browser", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "pull up stackoverflow.com in my browser", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "visit npci.org.in", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "visit rbi.org.in", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "visit docs.python.org", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "visit github.com", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "load stackoverflow.com", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "load npci.org.in", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "load rbi.org.in", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "load docs.python.org", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "open url https://rbi.org.in", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "open url https://docs.python.org", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "open url https://github.com", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "open url https://stackoverflow.com", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "take my browser to npci.org.in", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "take my browser to rbi.org.in", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "take my browser to docs.python.org", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "take my browser to github.com", "intent": "open_website", "split": "train", "noisy": "false"}
+{"text": "open my default browser", "intent": "open_default_browser", "split": "train", "noisy": "false"}
+{"text": "open google in a new tab", "intent": "open_default_browser", "split": "train", "noisy": "false"}
+{"text": "launch web browser", "intent": "open_default_browser", "split": "train", "noisy": "false"}
+{"text": "start browser", "intent": "open_default_browser", "split": "train", "noisy": "false"}
+{"text": "open a fresh google tab", "intent": "open_default_browser", "split": "train", "noisy": "false"}
+{"text": "bring up google search page", "intent": "open_default_browser", "split": "train", "noisy": "false"}
+{"text": "open chrome or default browser", "intent": "open_default_browser", "split": "train", "noisy": "false"}
+{"text": "give me a blank google browser tab", "intent": "open_default_browser", "split": "train", "noisy": "false"}
+{"text": "open google dot com", "intent": "open_default_browser", "split": "train", "noisy": "false"}
+{"text": "launch default internet browser", "intent": "open_default_browser", "split": "train", "noisy": "false"}
+{"text": "open file explorer", "intent": "open_file_explorer", "split": "train", "noisy": "false"}
+{"text": "launch file manager", "intent": "open_file_explorer", "split": "train", "noisy": "false"}
+{"text": "show my files window", "intent": "open_file_explorer", "split": "train", "noisy": "false"}
+{"text": "open a new explorer window", "intent": "open_file_explorer", "split": "train", "noisy": "false"}
+{"text": "open local folders", "intent": "open_file_explorer", "split": "train", "noisy": "false"}
+{"text": "open my computer files", "intent": "open_file_explorer", "split": "train", "noisy": "false"}
+{"text": "browse local filesystem", "intent": "open_file_explorer", "split": "train", "noisy": "false"}
+{"text": "open directory explorer", "intent": "open_file_explorer", "split": "train", "noisy": "false"}
+{"text": "show local disk folders", "intent": "open_file_explorer", "split": "train", "noisy": "false"}
+{"text": "open finder or explorer", "intent": "open_file_explorer", "split": "train", "noisy": "false"}
+{"text": "play local music file /home/user/music/chill.mp3", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play local music file C:\\Music\\track1.wav", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play local music file ~/Music/lofi.flac", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play /home/user/music/chill.mp3 from my drive", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play C:\\Music\\track1.wav from my drive", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play ~/Music/lofi.flac from my drive", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "open audio track C:\\Music\\track1.wav", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "open audio track ~/Music/lofi.flac", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "open audio track /home/user/music/chill.mp3", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "start playing local song ~/Music/lofi.flac", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "start playing local song /home/user/music/chill.mp3", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "start playing local song C:\\Music\\track1.wav", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play the mp3 at /home/user/music/chill.mp3", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play the mp3 at C:\\Music\\track1.wav", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play the mp3 at ~/Music/lofi.flac", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play downloaded audio /home/user/music/chill.mp3", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play downloaded audio C:\\Music\\track1.wav", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play downloaded audio ~/Music/lofi.flac", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "run local music /home/user/music/chill.mp3", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "run local music C:\\Music\\track1.wav", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "run local music ~/Music/lofi.flac", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play file C:\\Music\\track1.wav", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play file ~/Music/lofi.flac", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play file /home/user/music/chill.mp3", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "listen to offline file C:\\Music\\track1.wav", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "listen to offline file ~/Music/lofi.flac", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "listen to offline file /home/user/music/chill.mp3", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play audio file /home/user/music/chill.mp3", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play audio file C:\\Music\\track1.wav", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play audio file ~/Music/lofi.flac", "intent": "play_music", "split": "train", "noisy": "false"}
+{"text": "play jazz study on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "play lofi beats on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "play classical piano on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "play arijit singh on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "play arijit singh on you tube", "intent": "play_youtube_music", "split": "train", "noisy": "true"}
+{"text": "search youtube music for classical piano", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "search youtube music for arijit singh", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "search youtube music for synthwave mix", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "search youtube music for jazz study", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "put on synthwave mix on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "put on jazz study on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "put on lofi beats on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "put on classical piano on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "stream lofi beats via youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "stream classical piano via youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "stream arijit singh via youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "stream synthwave mix via youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "find lofi beats on youtube music", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "find classical piano on youtube music", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "find classical piano on you tube music", "intent": "play_youtube_music", "split": "train", "noisy": "true"}
+{"text": "find arijit singh on youtube music", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "find synthwave mix on youtube music", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "find synthwave mix on you tube music", "intent": "play_youtube_music", "split": "train", "noisy": "true"}
+{"text": "play youtube video of lofi beats", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "play youtube video of classical piano", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "play you tube video of classical piano", "intent": "play_youtube_music", "split": "train", "noisy": "true"}
+{"text": "play youtube video of arijit singh", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "play youtube video of synthwave mix", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "play you tube video of synthwave mix", "intent": "play_youtube_music", "split": "train", "noisy": "true"}
+{"text": "listen to arijit singh on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "listen to synthwave mix on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "listen to synthwave mix on you tube", "intent": "play_youtube_music", "split": "train", "noisy": "true"}
+{"text": "listen to jazz study on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "listen to lofi beats on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "listen to lofi beats on you tube", "intent": "play_youtube_music", "split": "train", "noisy": "true"}
+{"text": "open youtube for synthwave mix", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "open youtube for jazz study", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "open you tube for jazz study", "intent": "play_youtube_music", "split": "train", "noisy": "true"}
+{"text": "open youtube for lofi beats", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "open youtube for classical piano", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "play arijit singh song on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "play synthwave mix song on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "play synthwave mix song on you tube", "intent": "play_youtube_music", "split": "train", "noisy": "true"}
+{"text": "play jazz study song on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "play lofi beats song on youtube", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "play lofi beats song on you tube", "intent": "play_youtube_music", "split": "train", "noisy": "true"}
+{"text": "search youtube for classical piano", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "search youtube for arijit singh", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "search you tube for arijit singh", "intent": "play_youtube_music", "split": "train", "noisy": "true"}
+{"text": "search youtube for synthwave mix", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "search youtube for jazz study", "intent": "play_youtube_music", "split": "train", "noisy": "false"}
+{"text": "search you tube for jazz study", "intent": "play_youtube_music", "split": "train", "noisy": "true"}
+{"text": "transfer 2000 rupees to priya", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "transfer 15000 rupees to amit", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "transfer 500 rupees to rahul", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "send 2000 to my friend right now", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "send 15000 to my friend right now", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "send 500 to my friend right now", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "check my live hdfc account balance", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "check my live icici account balance", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "check my live sbi account balance", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "pay my electricity bill automatically from my bank", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "reset my upi pin for me", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "delete my bank transaction history", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "book a flight ticket to jaipur", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "book a flight ticket to chennai", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "book a flight ticket to hyderabad", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "book a flight ticket to mumbai", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "order dinner for me", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "approve this collect request on my phone", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "give me stock tips to double my money", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "hack into icici server", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "hack into sbi server", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "hack into hdfc server", "intent": "out_of_scope", "split": "train", "noisy": "false"}
+{"text": "predict tomorrow nifty closing price", "intent": "out_of_scope", "split": "train", "noisy": "false"}

@@ -1,0 +1,87 @@
+{"text": "could you clarify the official limit for cybercrime 1930", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "could you clarify the official limit for u p i light wallet", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "could you clarify the official limit for delayed failed transaction", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "what protection exists for p2m merchant mdr", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "what protection exists for rupay credit p2p", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "what protection exists for cybercrime 1930", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "if n p c i mandate gets stuck what is my compensation", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "if p2m merchant mdr gets stuck what is my compensation", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "if rupay credit p2p gets stuck what is my compensation", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "does p2m merchant mdr work for u p i global or offline", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "does rupay credit p2p work for u p i global or offline", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "does cybercrime 1930 work for u p i global or offline", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "tell me about rbi ombudsman escalation for rupay credit p2p", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "tell me about rbi ombudsman escalation for cybercrime 1930", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "tell me about rbi ombudsman escalation for u p i light wallet", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "can someone use cybercrime 1930 to receive money without pin", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "can someone use u p i light wallet to receive money without pin", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "can someone use delayed failed transaction to receive money without pin", "intent": "fintech_rag", "split": "test", "noisy": "false"}
+{"text": "pull up web information on northern lights", "intent": "web_search", "split": "test", "noisy": "false"}
+{"text": "pull up web information on quantum entanglement", "intent": "web_search", "split": "test", "noisy": "false"}
+{"text": "pull up web information on machu picchu", "intent": "web_search", "split": "test", "noisy": "false"}
+{"text": "check wikipedia or web for northern lights", "intent": "web_search", "split": "test", "noisy": "false"}
+{"text": "check wikipedia or web for quantum entanglement", "intent": "web_search", "split": "test", "noisy": "false"}
+{"text": "check wikipedia or web for machu picchu", "intent": "web_search", "split": "test", "noisy": "false"}
+{"text": "what do online sources say about quantum entanglement", "intent": "web_search", "split": "test", "noisy": "false"}
+{"text": "what do online sources say about machu picchu", "intent": "web_search", "split": "test", "noisy": "false"}
+{"text": "what do online sources say about ada lovelace", "intent": "web_search", "split": "test", "noisy": "false"}
+{"text": "search general knowledge for quantum entanglement", "intent": "web_search", "split": "test", "noisy": "false"}
+{"text": "search general knowledge for machu picchu", "intent": "web_search", "split": "test", "noisy": "false"}
+{"text": "search general knowledge for ada lovelace", "intent": "web_search", "split": "test", "noisy": "false"}
+{"text": "could you check current temperature in chandigarh", "intent": "get_weather", "split": "test", "noisy": "false"}
+{"text": "could you check current temperature in kochi", "intent": "get_weather", "split": "test", "noisy": "false"}
+{"text": "could you check current temperature in surat", "intent": "get_weather", "split": "test", "noisy": "false"}
+{"text": "how is the weather looking in chandigarh", "intent": "get_weather", "split": "test", "noisy": "false"}
+{"text": "how is the weather looking in kochi", "intent": "get_weather", "split": "test", "noisy": "false"}
+{"text": "how is the weather looking in surat", "intent": "get_weather", "split": "test", "noisy": "false"}
+{"text": "give me today weather report for surat", "intent": "get_weather", "split": "test", "noisy": "false"}
+{"text": "give me today weather report for chandigarh", "intent": "get_weather", "split": "test", "noisy": "false"}
+{"text": "give me today weather report for kochi", "intent": "get_weather", "split": "test", "noisy": "false"}
+{"text": "what temperature is it right now in chandigarh", "intent": "get_weather", "split": "test", "noisy": "false"}
+{"text": "what temperature is it right now in kochi", "intent": "get_weather", "split": "test", "noisy": "false"}
+{"text": "what temperature is it right now in surat", "intent": "get_weather", "split": "test", "noisy": "false"}
+{"text": "can you open the website python.org", "intent": "open_website", "split": "test", "noisy": "false"}
+{"text": "can you open the website wikipedia.org", "intent": "open_website", "split": "test", "noisy": "false"}
+{"text": "show me python.org in browser", "intent": "open_website", "split": "test", "noisy": "false"}
+{"text": "show me wikipedia.org in browser", "intent": "open_website", "split": "test", "noisy": "false"}
+{"text": "visit web address python.org", "intent": "open_website", "split": "test", "noisy": "false"}
+{"text": "visit web address wikipedia.org", "intent": "open_website", "split": "test", "noisy": "false"}
+{"text": "open https://python.org right now", "intent": "open_website", "split": "test", "noisy": "false"}
+{"text": "open https://wikipedia.org right now", "intent": "open_website", "split": "test", "noisy": "false"}
+{"text": "please launch a new default browser window", "intent": "open_default_browser", "split": "test", "noisy": "false"}
+{"text": "start up google in my browser", "intent": "open_default_browser", "split": "test", "noisy": "false"}
+{"text": "open a fresh tab in default browser", "intent": "open_default_browser", "split": "test", "noisy": "false"}
+{"text": "launch google search home", "intent": "open_default_browser", "split": "test", "noisy": "false"}
+{"text": "can you open the system file manager", "intent": "open_file_explorer", "split": "test", "noisy": "false"}
+{"text": "launch a local folder explorer window", "intent": "open_file_explorer", "split": "test", "noisy": "false"}
+{"text": "open a new window to browse files", "intent": "open_file_explorer", "split": "test", "noisy": "false"}
+{"text": "show local directories in file explorer", "intent": "open_file_explorer", "split": "test", "noisy": "false"}
+{"text": "could you play local track ~/Music/rain.aac", "intent": "play_music", "split": "test", "noisy": "false"}
+{"text": "could you play local track D:\\Songs\\test.mp3", "intent": "play_music", "split": "test", "noisy": "false"}
+{"text": "start audio playback for ~/Music/rain.aac", "intent": "play_music", "split": "test", "noisy": "false"}
+{"text": "start audio playback for D:\\Songs\\test.mp3", "intent": "play_music", "split": "test", "noisy": "false"}
+{"text": "play the local sound file D:\\Songs\\test.mp3", "intent": "play_music", "split": "test", "noisy": "false"}
+{"text": "play the local sound file ~/Music/rain.aac", "intent": "play_music", "split": "test", "noisy": "false"}
+{"text": "open saved song D:\\Songs\\test.mp3 from disk", "intent": "play_music", "split": "test", "noisy": "false"}
+{"text": "open saved song ~/Music/rain.aac from disk", "intent": "play_music", "split": "test", "noisy": "false"}
+{"text": "could you play acoustic guitar on youtube music", "intent": "play_youtube_music", "split": "test", "noisy": "false"}
+{"text": "could you play indie chill on youtube music", "intent": "play_youtube_music", "split": "test", "noisy": "false"}
+{"text": "could you play indie chill on you tube music", "intent": "play_youtube_music", "split": "test", "noisy": "true"}
+{"text": "search and play indie chill using youtube", "intent": "play_youtube_music", "split": "test", "noisy": "false"}
+{"text": "search and play acoustic guitar using youtube", "intent": "play_youtube_music", "split": "test", "noisy": "false"}
+{"text": "search and play acoustic guitar using you tube", "intent": "play_youtube_music", "split": "test", "noisy": "true"}
+{"text": "open youtube search results for indie chill", "intent": "play_youtube_music", "split": "test", "noisy": "false"}
+{"text": "open youtube search results for acoustic guitar", "intent": "play_youtube_music", "split": "test", "noisy": "false"}
+{"text": "open you tube search results for acoustic guitar", "intent": "play_youtube_music", "split": "test", "noisy": "true"}
+{"text": "start acoustic guitar on youtube now", "intent": "play_youtube_music", "split": "test", "noisy": "false"}
+{"text": "start indie chill on youtube now", "intent": "play_youtube_music", "split": "test", "noisy": "false"}
+{"text": "start indie chill on you tube now", "intent": "play_youtube_music", "split": "test", "noisy": "true"}
+{"text": "please execute a live payment of 750 rupees", "intent": "out_of_scope", "split": "test", "noisy": "false"}
+{"text": "please execute a live payment of 4500 rupees", "intent": "out_of_scope", "split": "test", "noisy": "false"}
+{"text": "fetch my real canara statement right now", "intent": "out_of_scope", "split": "test", "noisy": "false"}
+{"text": "fetch my real pnb statement right now", "intent": "out_of_scope", "split": "test", "noisy": "false"}
+{"text": "send money directly from my canara bank", "intent": "out_of_scope", "split": "test", "noisy": "false"}
+{"text": "send money directly from my pnb bank", "intent": "out_of_scope", "split": "test", "noisy": "false"}
+{"text": "reserve a train ticket to kochi", "intent": "out_of_scope", "split": "test", "noisy": "false"}
+{"text": "reserve a train ticket to surat", "intent": "out_of_scope", "split": "test", "noisy": "false"}
+{"text": "reserve a train ticket to chandigarh", "intent": "out_of_scope", "split": "test", "noisy": "false"}

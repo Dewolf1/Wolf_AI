@@ -1,0 +1,59 @@
+{
+  "intents": [
+    "fintech_rag",
+    "web_search",
+    "get_weather",
+    "open_website",
+    "open_default_browser",
+    "open_file_explorer",
+    "play_music",
+    "play_youtube_music",
+    "out_of_scope"
+  ],
+  "feature_dim": 1469,
+  "device_used": "cuda",
+  "device_name": "NVIDIA GeForce RTX 2070",
+  "train_samples": 346,
+  "val_samples": 85,
+  "epochs": 80,
+  "best_val_acc": 0.9059,
+  "best_val_loss": 0.6007,
+  "train_seconds": 1.637,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.462,
+      "train_acc": 0.7052,
+      "val_loss": 1.1275,
+      "val_acc": 0.8353
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.2806,
+      "train_acc": 1.0,
+      "val_loss": 0.6905,
+      "val_acc": 0.8353
+    },
+    {
+      "epoch": 40,
+      "train_loss": 0.2802,
+      "train_acc": 1.0,
+      "val_loss": 0.7092,
+      "val_acc": 0.8353
+    },
+    {
+      "epoch": 60,
+      "train_loss": 0.2798,
+      "train_acc": 1.0,
+      "val_loss": 0.7108,
+      "val_acc": 0.8353
+    },
+    {
+      "epoch": 80,
+      "train_loss": 0.2795,
+      "train_acc": 1.0,
+      "val_loss": 0.7176,
+      "val_acc": 0.8235
+    }
+  ]
+}

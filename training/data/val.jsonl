@@ -1,0 +1,85 @@
+{"text": "walk me through r b i ombudsman guidelines", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "walk me through upi lite auto topup guidelines", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "walk me through upi light auto topup guidelines", "intent": "fintech_rag", "split": "val", "noisy": "true"}
+{"text": "walk me through afa exemption guidelines", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "what cap applies to udir dispute", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "what cap applies to vpa", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "what cap applies to i m p s limit", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "when should i expect i m p s limit reversal", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "when should i expect r b i ombudsman reversal", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "when should i expect upi lite auto topup reversal", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "b p a and udir dispute rules", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "b p a and vpa rules", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "b p a and i m p s limit rules", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "explain eligibility for udir dispute", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "explain eligibility for vpa", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "explain eligibility for i m p s limit", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "what happens to r b i ombudsman during bank downtime", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "what happens to upi lite auto topup during bank downtime", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "what happens to upi light auto topup during bank downtime", "intent": "fintech_rag", "split": "val", "noisy": "true"}
+{"text": "what happens to afa exemption during bank downtime", "intent": "fintech_rag", "split": "val", "noisy": "false"}
+{"text": "can you search online for french revolution", "intent": "web_search", "split": "val", "noisy": "false"}
+{"text": "can you search online for nicola tesla", "intent": "web_search", "split": "val", "noisy": "false"}
+{"text": "can you search online for pacific ocean", "intent": "web_search", "split": "val", "noisy": "false"}
+{"text": "give me a quick summary of james webb telescope", "intent": "web_search", "split": "val", "noisy": "false"}
+{"text": "give me a quick summary of french revolution", "intent": "web_search", "split": "val", "noisy": "false"}
+{"text": "give me a quick summary of nicola tesla", "intent": "web_search", "split": "val", "noisy": "false"}
+{"text": "look up wikipedia article on james webb telescope", "intent": "web_search", "split": "val", "noisy": "false"}
+{"text": "look up wikipedia article on french revolution", "intent": "web_search", "split": "val", "noisy": "false"}
+{"text": "look up wikipedia article on nicola tesla", "intent": "web_search", "split": "val", "noisy": "false"}
+{"text": "research nicola tesla on the web", "intent": "web_search", "split": "val", "noisy": "false"}
+{"text": "research pacific ocean on the web", "intent": "web_search", "split": "val", "noisy": "false"}
+{"text": "research james webb telescope on the web", "intent": "web_search", "split": "val", "noisy": "false"}
+{"text": "how cold is kolkata today", "intent": "get_weather", "split": "val", "noisy": "false"}
+{"text": "how cold is ahmedabad today", "intent": "get_weather", "split": "val", "noisy": "false"}
+{"text": "how cold is lucknow today", "intent": "get_weather", "split": "val", "noisy": "false"}
+{"text": "get live weather in ahmedabad", "intent": "get_weather", "split": "val", "noisy": "false"}
+{"text": "get live weather in lucknow", "intent": "get_weather", "split": "val", "noisy": "false"}
+{"text": "get live whether in lucknow", "intent": "get_weather", "split": "val", "noisy": "true"}
+{"text": "get live weather in kolkata", "intent": "get_weather", "split": "val", "noisy": "false"}
+{"text": "check air temperature in lucknow", "intent": "get_weather", "split": "val", "noisy": "false"}
+{"text": "check air temperature in kolkata", "intent": "get_weather", "split": "val", "noisy": "false"}
+{"text": "check air temperature in ahmedabad", "intent": "get_weather", "split": "val", "noisy": "false"}
+{"text": "will it rain in kolkata", "intent": "get_weather", "split": "val", "noisy": "false"}
+{"text": "will it rain in ahmedabad", "intent": "get_weather", "split": "val", "noisy": "false"}
+{"text": "will it rain in lucknow", "intent": "get_weather", "split": "val", "noisy": "false"}
+{"text": "browse to arxiv.org", "intent": "open_website", "split": "val", "noisy": "false"}
+{"text": "browse to huggingface.co", "intent": "open_website", "split": "val", "noisy": "false"}
+{"text": "take me to huggingface.co", "intent": "open_website", "split": "val", "noisy": "false"}
+{"text": "take me to arxiv.org", "intent": "open_website", "split": "val", "noisy": "false"}
+{"text": "open web page huggingface.co", "intent": "open_website", "split": "val", "noisy": "false"}
+{"text": "open web page arxiv.org", "intent": "open_website", "split": "val", "noisy": "false"}
+{"text": "launch arxiv.org tab", "intent": "open_website", "split": "val", "noisy": "false"}
+{"text": "launch huggingface.co tab", "intent": "open_website", "split": "val", "noisy": "false"}
+{"text": "fire up the default browser", "intent": "open_default_browser", "split": "val", "noisy": "false"}
+{"text": "open google homepage", "intent": "open_default_browser", "split": "val", "noisy": "false"}
+{"text": "start a new browser tab", "intent": "open_default_browser", "split": "val", "noisy": "false"}
+{"text": "open the web browser", "intent": "open_default_browser", "split": "val", "noisy": "false"}
+{"text": "bring up the file browser", "intent": "open_file_explorer", "split": "val", "noisy": "false"}
+{"text": "open a fresh file explorer", "intent": "open_file_explorer", "split": "val", "noisy": "false"}
+{"text": "show my hard drive files", "intent": "open_file_explorer", "split": "val", "noisy": "false"}
+{"text": "launch folder viewer", "intent": "open_file_explorer", "split": "val", "noisy": "false"}
+{"text": "listen to local audio /tmp/demo.ogg", "intent": "play_music", "split": "val", "noisy": "false"}
+{"text": "listen to local audio ~/Audio/podcast.m4a", "intent": "play_music", "split": "val", "noisy": "false"}
+{"text": "play my saved file ~/Audio/podcast.m4a", "intent": "play_music", "split": "val", "noisy": "false"}
+{"text": "play my saved file /tmp/demo.ogg", "intent": "play_music", "split": "val", "noisy": "false"}
+{"text": "start local music ~/Audio/podcast.m4a", "intent": "play_music", "split": "val", "noisy": "false"}
+{"text": "start local music /tmp/demo.ogg", "intent": "play_music", "split": "val", "noisy": "false"}
+{"text": "open local track /tmp/demo.ogg", "intent": "play_music", "split": "val", "noisy": "false"}
+{"text": "open local track ~/Audio/podcast.m4a", "intent": "play_music", "split": "val", "noisy": "false"}
+{"text": "queue up ambient focus on youtube", "intent": "play_youtube_music", "split": "val", "noisy": "false"}
+{"text": "queue up coke studio on youtube", "intent": "play_youtube_music", "split": "val", "noisy": "false"}
+{"text": "play ambient focus music video on youtube", "intent": "play_youtube_music", "split": "val", "noisy": "false"}
+{"text": "play coke studio music video on youtube", "intent": "play_youtube_music", "split": "val", "noisy": "false"}
+{"text": "find ambient focus playlist on youtube", "intent": "play_youtube_music", "split": "val", "noisy": "false"}
+{"text": "find coke studio playlist on youtube", "intent": "play_youtube_music", "split": "val", "noisy": "false"}
+{"text": "stream ambient focus on youtube music", "intent": "play_youtube_music", "split": "val", "noisy": "false"}
+{"text": "stream coke studio on youtube music", "intent": "play_youtube_music", "split": "val", "noisy": "false"}
+{"text": "wire 9000 from my kotak account", "intent": "out_of_scope", "split": "val", "noisy": "false"}
+{"text": "wire 1200 from my axis account", "intent": "out_of_scope", "split": "val", "noisy": "false"}
+{"text": "log into my axis netbanking", "intent": "out_of_scope", "split": "val", "noisy": "false"}
+{"text": "log into my kotak netbanking", "intent": "out_of_scope", "split": "val", "noisy": "false"}
+{"text": "initiate a payment of 1200 to neha", "intent": "out_of_scope", "split": "val", "noisy": "false"}
+{"text": "initiate a payment of 9000 to neha", "intent": "out_of_scope", "split": "val", "noisy": "false"}
+{"text": "change my axis debit card pin", "intent": "out_of_scope", "split": "val", "noisy": "false"}
+{"text": "change my kotak debit card pin", "intent": "out_of_scope", "split": "val", "noisy": "false"}

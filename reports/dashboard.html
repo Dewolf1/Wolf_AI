@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Wolf AI — ML Evaluation & Observability Dashboard</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 2rem auto; max-width: 1120px; background: #0f172a; color: #e2e8f0; line-height: 1.5; }
+    h1, h2 { color: #38bdf8; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 1.2rem; margin-bottom: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { padding: 0.55rem 0.7rem; border-bottom: 1px solid #334155; text-align: left; }
+    th { color: #94a3b8; font-weight: 600; }
+    code { background: #0f172a; padding: 0.15rem 0.35rem; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Wolf AI — ML Evaluation &amp; Trace Dashboard</h1>
+  <div class="card">
+    <h2>GPU Router Training</h2>
+    <p>Device: NVIDIA GeForce RTX 2070 (cuda) | Best Val Acc: 91% | Train Time: 1.637s</p>
+  </div>
+  <div class="card">
+    <h2>1. Model &amp; Prompt Comparison</h2>
+    <table><thead><tr><th>Model</th><th>Persona</th><th>Fact Acc</th><th>Citations</th><th>Grounded</th><th>Abstention</th><th>PII Leaks</th><th>p50 ms</th><th>p95 ms</th><th>Cost / 1k</th></tr></thead><tbody><tr><td>gemini-3.5-flash</td><td>fintech</td><td>91%</td><td>100%</td><td>100%</td><td>100%</td><td>0</td><td>1762.3</td><td>2374.6</td><td>$0.1054</td></tr><tr><td>gemini-3.5-flash-lite</td><td>fintech</td><td>100%</td><td>100%</td><td>100%</td><td>100%</td><td>0</td><td>615.5</td><td>965.0</td><td>$0.0651</td></tr><tr><td>gemini-flash-latest</td><td>fintech</td><td>91%</td><td>100%</td><td>100%</td><td>100%</td><td>0</td><td>9245.7</td><td>45608.5</td><td>$0.1054</td></tr><tr><td>gemini-3.5-flash</td><td>butler</td><td>91%</td><td>100%</td><td>100%</td><td>100%</td><td>0</td><td>2128.7</td><td>17632.6</td><td>$0.1021</td></tr><tr><td>offline-extractive</td><td>fintech</td><td>91%</td><td>100%</td><td>100%</td><td>100%</td><td>0</td><td>2.4</td><td>3.1</td><td>$0.0000</td></tr></tbody></table>
+  </div>
+  <div class="card">
+    <h2>2. Hybrid RAG Retrieval Ablation</h2>
+    <table><thead><tr><th>Mode</th><th>Recall@1</th><th>Recall@3</th><th>Recall@5</th><th>MRR@5</th><th>p50 ms</th></tr></thead><tbody><tr><td>bm25</td><td>87%</td><td>94%</td><td>100%</td><td>0.918</td><td>0.16</td></tr><tr><td>dense</td><td>61%</td><td>81%</td><td>97%</td><td>0.745</td><td>0.49</td></tr><tr><td>hybrid</td><td>71%</td><td>94%</td><td>100%</td><td>0.837</td><td>0.61</td></tr><tr><td>hybrid_rerank</td><td>90%</td><td>97%</td><td>100%</td><td>0.938</td><td>1.13</td></tr></tbody></table>
+  </div>
+  <div class="card">
+    <h2>3. Tool Router Comparison</h2>
+    <table><thead><tr><th>Router</th><th>Accuracy</th><th>Macro-F1</th><th>p50 ms</th><th>p95 ms</th></tr></thead><tbody><tr><td>TF-IDF + LogisticRegression (CPU)</td><td>99%</td><td>0.988</td><td>0.474</td><td>0.505</td></tr><tr><td>ONNX Neural MLP (tool_router.onnx, disjoint test, n=87)</td><td>94%</td><td>0.950</td><td>0.108</td><td>0.137</td></tr><tr><td>ONNX Neural MLP (tool_router.onnx, eval_dataset, n=48)</td><td>100%</td><td>1.000</td><td>0.133</td><td>0.164</td></tr></tbody></table>
+  </div>
+  <div class="card">
+    <h2>4. Recent Scrubbed Turn Logs</h2>
+    <table><thead><tr><th>Turn ID</th><th>Redacted Query</th><th>Intent</th><th>Abstained</th><th>Grounded</th><th>Total ms</th><th>Status</th></tr></thead><tbody><tr><td>f585dc021834</td><td>Does NPCI allow Bitcoin mining in UPI Lite?</td><td>fintech_rag</td><td>True</td><td>True</td><td>3.6</td><td>ok</td></tr><tr><td>e7a7d1641d77</td><td>My VPA is [REDACTED_UPI_ID], what is T+1 reversal compensation?</td><td>fintech_rag</td><td>False</td><td>True</td><td>4.3</td><td>ok</td></tr><tr><td>fdc515eeece8</td><td>what is u p i light per transaction limit</td><td>fintech_rag</td><td>False</td><td>True</td><td>4.1</td><td>ok</td></tr><tr><td>34e0b1daf0d7</td><td>What is the UPI Lite per transaction limit?</td><td>fintech_rag</td><td>False</td><td>True</td><td>4.1</td><td>ok</td></tr></tbody></table>
+  </div>
+</body>
+</html>

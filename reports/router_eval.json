@@ -1,0 +1,309 @@
+{
+  "test_split_size": 87,
+  "eval_dataset_size": 48,
+  "baselines": {
+    "tfidf_logreg": {
+      "model": "TF-IDF + LogisticRegression (CPU)",
+      "accuracy": 0.9885,
+      "macro_f1": 0.9881,
+      "p50_ms": 0.474,
+      "p95_ms": 0.505
+    },
+    "onnx_neural_test": {
+      "model": "ONNX Neural MLP (tool_router.onnx, disjoint test, n=87)",
+      "backend": "onnxruntime",
+      "accuracy": 0.9425,
+      "macro_f1": 0.9502,
+      "p50_ms": 0.108,
+      "p95_ms": 0.137,
+      "labels": [
+        "fintech_rag",
+        "web_search",
+        "get_weather",
+        "open_website",
+        "open_default_browser",
+        "open_file_explorer",
+        "play_music",
+        "play_youtube_music",
+        "out_of_scope"
+      ],
+      "confusion_matrix": [
+        [
+          17,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9
+        ]
+      ],
+      "per_class_f1": {
+        "fintech_rag": 0.9714,
+        "web_search": 0.8,
+        "get_weather": 1.0,
+        "open_website": 0.8571,
+        "open_default_browser": 1.0,
+        "open_file_explorer": 1.0,
+        "play_music": 1.0,
+        "play_youtube_music": 0.9231,
+        "out_of_scope": 1.0
+      },
+      "error_count": 5
+    },
+    "onnx_neural_eval_48": {
+      "model": "ONNX Neural MLP (tool_router.onnx, eval_dataset, n=48)",
+      "backend": "onnxruntime",
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "p50_ms": 0.133,
+      "p95_ms": 0.164,
+      "labels": [
+        "fintech_rag",
+        "web_search",
+        "get_weather",
+        "open_website",
+        "open_default_browser",
+        "open_file_explorer",
+        "play_music",
+        "play_youtube_music",
+        "out_of_scope"
+      ],
+      "confusion_matrix": [
+        [
+          38,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "per_class_f1": {
+        "fintech_rag": 1.0,
+        "web_search": 1.0,
+        "get_weather": 1.0,
+        "open_website": 1.0,
+        "open_default_browser": 1.0,
+        "open_file_explorer": 1.0,
+        "play_music": 1.0,
+        "play_youtube_music": 1.0,
+        "out_of_scope": 1.0
+      },
+      "error_count": 0
+    }
+  },
+  "sample_errors": [
+    {
+      "text": "what protection exists for p2m merchant mdr",
+      "expected": "fintech_rag",
+      "predicted": "web_search",
+      "confidence": 0.5249
+    },
+    {
+      "text": "search general knowledge for machu picchu",
+      "expected": "web_search",
+      "predicted": "play_youtube_music",
+      "confidence": 0.5941
+    },
+    {
+      "text": "search general knowledge for ada lovelace",
+      "expected": "web_search",
+      "predicted": "play_youtube_music",
+      "confidence": 0.5941
+    },
+    {
+      "text": "show me wikipedia.org in browser",
+      "expected": "open_website",
+      "predicted": "web_search",
+      "confidence": 0.3182
+    },
+    {
+      "text": "visit web address wikipedia.org",
+      "expected": "open_website",
+      "predicted": "web_search",
+      "confidence": 0.4344
+    }
+  ]
+}
