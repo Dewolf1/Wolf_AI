@@ -117,6 +117,17 @@ venv/bin/python dashboard/build_dashboard.py   # opens via reports/dashboard.htm
 venv/bin/python agent.py start
 ```
 
+#### Native desktop overlay
+
+With the worker running, launch the floating wolf from a second terminal in the repository. On Linux, install your distribution’s PortAudio runtime first.
+
+```bash
+venv/bin/pip install '.[desktop]'
+venv/bin/python overlay/desktop.py
+```
+
+Click the wolf to start or end a microphone session. Drag the logo to move it. The cyan rings follow the microphone and turn periwinkle with Wolf’s reply. Press **C** while Wolf has focus, or right-click and choose **Subtitles**, to toggle captions beneath the logo. Subtitles start hidden. **Esc** closes Wolf.
+
 ### 4. Run Tests, Evals & Linting
 ```bash
 venv/bin/ruff check wolf_ai tools.py agent.py eval training tests dashboard
