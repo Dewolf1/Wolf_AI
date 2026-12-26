@@ -3,6 +3,7 @@
 import asyncio
 import math
 import sys
+from collections import deque
 from contextlib import suppress
 from pathlib import Path
 from time import monotonic
@@ -29,7 +30,7 @@ class Panel(QWidget):
         self.setAttribute(Qt.WA_TranslucentBackground)
         self.setFixedSize(382, 182)
         self.status = IDLE
-        self.caption = ""
+        self.reset_captions()
         self.samples = {}
         self.level = 0.0
         self.phase = 0.0
@@ -41,10 +42,6 @@ class Panel(QWidget):
         self.call = None
         self.closing = False
         self.subtitles = False
-        self.pending_text = ""
-        self.last_voice = 0.0
-        self.next_word = 0.0
-        self.word_count = 0
         self.dragging = False
         self.setAccessibleName("Wolf voice. Click to talk, C for subtitles")
         self.setToolTip(
@@ -57,9 +54,11 @@ class Panel(QWidget):
 
     def toggle(self):
         if self.call:
-            self.call.cancel()
+            if not self.call.cancelling():
+                self.call.cancel()
         else:
-            self.status, self.caption = "Connecting…", ""
+            self.status = "Connecting…"
+            self.reset_captions()
             self.setToolTip("Click to end mic · C for subtitles · Right-click for controls")
             self.call = asyncio.create_task(conversation(self))
             self.call.add_done_callback(self.finished)
@@ -67,15 +66,13 @@ class Panel(QWidget):
     def finished(self, task):
         self.call = None
         self.samples.clear()
-        self.caption = ""
+        self.reset_captions()
         self.status = IDLE
         if not task.cancelled() and (error := task.exception()):
             self.status = str(error) or type(error).__name__
-        self.pending_text = ""
-        self.last_voice = 0
         self.update()
         self.setToolTip(self.status + " · C for subtitles")
-        if self.status != IDLE:
+        if self.status != IDLE and not self.closing:
             from PyQt5.QtWidgets import QToolTip
 
             QToolTip.showText(self.mapToGlobal(self.rect().center()), self.status, self)
@@ -97,10 +94,12 @@ class Panel(QWidget):
     def closeEvent(self, event):
         self.closing = True
         if self.call:
-            self.call.cancel()
+            self.toggle()
         event.accept()
 
     def keyPressEvent(self, event):
+        if event.isAutoRepeat():
+            return
         if event.key() == Qt.Key_Escape:
             self.close()
         elif event.key() == Qt.Key_C:
@@ -136,19 +135,40 @@ class Panel(QWidget):
             self.press_global = None
             self.drag_offset = None
 
+    def reset_captions(self):
+        self.caption = ""
+        self.segment = None
+        self.pending = deque(maxlen=64)
+        self.last_voice = 0.0
+        self.caption_until = 0.0
+        self.heard_segment = False
+
+    def queue_caption(self, segment, text, due):
+        if segment != self.segment:
+            self.pending.clear()
+            # The first transcript may arrive after the first audible block.
+            if self.segment is not None:
+                self.heard_segment = False
+            self.segment = segment
+        self.pending.append((due, " ".join(text.split()[-9:])))
+
+    def advance_captions(self, now):
+        if not self.heard_segment:
+            return
+        while self.pending and self.pending[0][0] <= now:
+            _, self.caption = self.pending.popleft()
+            self.caption_until = now + 1.5
+
     def rendered(self, level):
         now = monotonic()
         self.samples["Wolf"] = (level, now)
         if level <= 0.015:
             return
         self.last_voice = now
-        words = self.pending_text.split()
-        if now >= self.next_word and self.word_count < len(words):
-            self.word_count += 1
-            # LiveKit streams synchronized text. Pace bursts returned in a single update.
-            self.next_word = now + 0.16
-        if self.word_count:
-            self.caption = " ".join(words[max(0, self.word_count - 9) : self.word_count])
+        if not self.heard_segment:
+            self.caption = ""
+            self.heard_segment = True
+        self.caption_until = now + 1.5
 
     def paintEvent(self, event):
         now = monotonic()
@@ -166,7 +186,8 @@ class Panel(QWidget):
             self.reply_mix += (mix - self.reply_mix) * -math.expm1(-elapsed / 0.09)
         elif not speaking:
             self.reply_mix *= math.exp(-elapsed / 0.14)
-        if speaking or self.status == "Thinking":
+        waiting = self.call and self.status not in ("Listening", "Thinking")
+        if speaking or waiting or self.status == "Thinking":
             self.phase = (self.phase + elapsed * (2 + 3 * level)) % math.tau
         mic_color, reply_color = QColor(CYAN), QColor(VIOLET)
         color = QColor.fromRgbF(
@@ -175,7 +196,9 @@ class Panel(QWidget):
                 for x, y in zip(mic_color.getRgbF(), reply_color.getRgbF(), strict=True)
             )
         )
-        if self.status == "Thinking" and not speaking:
+        if not self.call:
+            color = QColor("#639b9b" if self.status == IDLE else "#ff927d")
+        elif waiting or (self.status == "Thinking" and not speaking):
             color = QColor("#f1c483")
         p = QPainter(self)
         p.setRenderHint(QPainter.Antialiasing)
@@ -193,6 +216,9 @@ class Panel(QWidget):
             p.rotate(6)
         p.setBrush(Qt.NoBrush)
         phase = self.phase
+        if waiting:
+            p.setPen(QPen(color, 2.5))
+            p.drawArc(-55, -55, 110, 110, int(-math.degrees(phase) * 16), 80 * 16)
         for ring in range(8):
             ink = QColor(color)
             ink.setAlpha(70 + ring * 17)
@@ -225,7 +251,7 @@ class Panel(QWidget):
             p.drawLine(QPointF(15 * sign, -12), QPointF(5 * sign, 2))
             p.drawLine(QPointF(5 * sign, 2), QPointF(0, 12))
         p.restore()
-        visible = self.subtitles and self.caption and now - self.last_voice < 1.0
+        visible = self.subtitles and self.caption and now < self.caption_until
         region = self.logo_region
         if visible:
             p.setFont(QFont("Inter", 12, QFont.DemiBold))

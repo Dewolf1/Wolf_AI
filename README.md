@@ -128,6 +128,8 @@ venv/bin/python overlay/desktop.py
 
 Click the wolf to start or end a microphone session. Drag the logo to move it. The cyan rings follow the microphone and turn periwinkle with Wolf’s reply. Press **C** while Wolf has focus, or right-click and choose **Subtitles**, to toggle captions beneath the logo. Subtitles start hidden. **Esc** closes Wolf.
 
+An amber sweep shows that Wolf is connecting. The microphone opens once the worker publishes its audio track. If the ring turns red, hover over the wolf for the error, then click to retry. The client closes a session that receives no worker track within 15 seconds or no audible greeting within 25 seconds of starting audio.
+
 ### 4. Run Tests, Evals & Linting
 ```bash
 venv/bin/ruff check wolf_ai tools.py agent.py eval training tests dashboard
