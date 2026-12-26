@@ -18,6 +18,18 @@ BLOCK_SAMPLES = SAMPLE_RATE // 100  # 10 ms for LiveKit echo cancellation
 BLOCK_BYTES = BLOCK_SAMPLES * 2  # mono signed 16-bit PCM
 MAX_ECHO_DELAY_MS = 500  # LiveKit's audio processor rejects larger delays.
 DEVICE_TIMEOUT = 1.5
+WORKER_TIMEOUT = 15
+GREETING_TIMEOUT = 25
+
+
+async def finish_before_cancel(operation):
+    """Let native operations finish registering their resources before teardown."""
+    task = asyncio.create_task(operation)
+    try:
+        return await asyncio.shield(task)
+    except asyncio.CancelledError:
+        await asyncio.gather(task, return_exceptions=True)
+        raise
 
 
 def room_credentials() -> dict[str, str]:
@@ -86,13 +98,7 @@ class DesktopAudio:
             stack.callback(stream.close)
             stream.start()
 
-        # Wait for a pending open before unwinding the stack, even on cancellation.
-        opening = asyncio.create_task(asyncio.to_thread(start))
-        try:
-            await asyncio.shield(opening)
-        except asyncio.CancelledError:
-            await opening
-            raise
+        await finish_before_cancel(asyncio.to_thread(start))
 
     async def play(self, track):
         stream = rtc.AudioStream(
@@ -132,11 +138,13 @@ class DesktopAudio:
     async def capture(self, source, panel):
         last_input = monotonic()
         self.last_output = last_input
+        panel.status = "Listening"
         while monotonic() - min(last_input, self.last_output) < DEVICE_TIMEOUT:
             now = monotonic()
             while self.played and self.played[0][0] <= now:
                 _, block = self.played.popleft()
                 panel.rendered(audio_level(block))
+            panel.advance_captions(now)
             if not self.input:
                 await asyncio.sleep(0.005)
                 continue
@@ -163,9 +171,14 @@ async def conversation(panel):
     audio = DesktopAudio()
     players = {}
     done = asyncio.Event()
+    ready = asyncio.Event()
     tasks = set()
     failures = []
     latest_reader = None
+
+    def disconnected(*_):
+        done.set()
+        ready.set()
 
     def spawn(coro):
         task = asyncio.create_task(coro)
@@ -188,7 +201,7 @@ async def conversation(panel):
                 participant.kind == rtc.ParticipantKind.PARTICIPANT_KIND_AGENT
                 and track.kind == rtc.TrackKind.KIND_AUDIO
             ):
-                panel.status = "Listening"
+                ready.set()
                 players[track.sid] = spawn(audio.play(track))
 
         @room.on("track_unsubscribed")
@@ -198,7 +211,10 @@ async def conversation(panel):
 
         @room.on("participant_attributes_changed")
         def attributes(changed, participant):
-            if participant.kind == rtc.ParticipantKind.PARTICIPANT_KIND_AGENT:
+            if participant.kind == rtc.ParticipantKind.PARTICIPANT_KIND_AGENT and panel.status in (
+                "Listening",
+                "Thinking",
+            ):
                 panel.status = (
                     "Thinking"
                     if participant.attributes.get("lk.agent.state") == "thinking"
@@ -208,9 +224,9 @@ async def conversation(panel):
         @room.on("participant_disconnected")
         def left(participant):
             if participant.kind == rtc.ParticipantKind.PARTICIPANT_KIND_AGENT:
-                done.set()
+                disconnected()
 
-        room.on("disconnected", lambda reason: done.set())
+        room.on("disconnected", disconnected)
 
         async def read_caption(reader, who):
             nonlocal latest_reader
@@ -219,16 +235,18 @@ async def conversation(panel):
                 reader.close()
                 return
             segment = (reader.info.attributes or {}).get("lk.segment_id", reader.info.stream_id)
-            if latest_reader is None or segment != latest_reader[0]:
-                panel.word_count = 0
-                panel.pending_text = panel.caption = ""
-            latest_reader = (segment, reader)
+            latest_reader = reader
             text = ""
             try:
                 async for chunk in reader:
                     text += chunk
-                    if latest_reader[1] is reader:
-                        panel.pending_text = text
+                    if latest_reader is reader:
+                        # LiveKit paces the transcript at the worker. Add only
+                        # what is still queued for local speaker playback.
+                        queued = len(audio.output) * BLOCK_SAMPLES / SAMPLE_RATE
+                        panel.queue_caption(
+                            segment, text, monotonic() + queued + audio.output_delay
+                        )
             finally:
                 reader.close()
 
@@ -237,19 +255,39 @@ async def conversation(panel):
         )
         try:
             stack.push_async_callback(room.disconnect)
-            await room.connect(credentials["url"], credentials["token"])
+            # Cancelling connect before the room-ready acknowledgement can
+            # strand the native LiveKit event queue during a fast second click.
+            await finish_before_cancel(room.connect(credentials["url"], credentials["token"]))
+            panel.status = "Waiting for Wolf"
+            try:
+                await asyncio.wait_for(ready.wait(), WORKER_TIMEOUT)
+            except TimeoutError as exc:
+                raise RuntimeError(
+                    "Start the Wolf voice worker, then click the logo to retry."
+                ) from exc
+            if done.is_set():
+                raise RuntimeError("Wolf disconnected. Click the logo to reconnect.")
+            panel.status = "Starting audio"
             source = rtc.AudioSource(SAMPLE_RATE, 1, queue_size_ms=100)
             stack.push_async_callback(source.aclose)
             mic = rtc.LocalAudioTrack.create_audio_track("microphone", source)
-            await room.local_participant.publish_track(
-                mic, rtc.TrackPublishOptions(source=rtc.TrackSource.SOURCE_MICROPHONE)
+            await finish_before_cancel(
+                room.local_participant.publish_track(
+                    mic, rtc.TrackPublishOptions(source=rtc.TrackSource.SOURCE_MICROPHONE)
+                )
             )
             spawn(audio.run(source, panel))
-            if panel.status == "Connecting…":
-                panel.status = "Waiting for Wolf"
-            await done.wait()
+            try:
+                await asyncio.wait_for(done.wait(), GREETING_TIMEOUT)
+            except TimeoutError:
+                if not panel.last_voice:
+                    raise RuntimeError(
+                        "No reply audio from Wolf. Check the worker and retry."
+                    ) from None
+                await done.wait()
             if failures:
                 raise failures[0]
+            raise RuntimeError("Wolf disconnected. Click the logo to reconnect.")
         finally:
             room.off("track_unsubscribed", unsubscribed)
             room.off("track_subscribed", subscribed)

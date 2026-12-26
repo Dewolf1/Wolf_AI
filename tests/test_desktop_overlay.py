@@ -2,7 +2,7 @@
 
 import asyncio
 from types import SimpleNamespace
-from unittest.mock import Mock
+from unittest.mock import AsyncMock, Mock
 
 import pytest
 
@@ -63,7 +63,7 @@ def test_slow_device_preserves_speaker_time_and_bounds_echo_delay(voice, monkeyp
 
 def test_voice_levels_follow_device_clock(voice, monkeypatch):
     audio = voice.DesktopAudio()
-    panel = SimpleNamespace(samples={}, rendered=Mock())
+    panel = SimpleNamespace(samples={}, rendered=Mock(), advance_captions=Mock())
     audio.played.append((7.5, bytes([12]) * voice.BLOCK_BYTES))
     now = 7.0
     monkeypatch.setattr(voice, "monotonic", lambda: now)
@@ -92,7 +92,7 @@ def test_stalled_device_restarts_once_and_releases_both_streams(voice, monkeypat
     monkeypatch.setattr(voice, "sys", SimpleNamespace(platform="test"))
     monkeypatch.setattr(voice, "DEVICE_TIMEOUT", 0)
     with pytest.raises(RuntimeError, match="Audio device stopped"):
-        asyncio.run(audio.run(None, None))
+        asyncio.run(audio.run(None, SimpleNamespace()))
     for stream in streams:
         stream.start.assert_called_once()
         stream.close.assert_called_once()
@@ -122,3 +122,104 @@ def test_drag_does_not_toggle_mic(panel, native, monkeypatch):
     panel.mousePressEvent(event)
     panel.mouseReleaseEvent(event)
     toggle.assert_called_once()
+
+
+def test_subtitles_wait_for_playback_and_keep_late_words(panel):
+    assert not panel.subtitles
+    panel.toggle_subtitles()
+    panel.queue_caption("first", "Your payment", 2)
+    panel.rendered(0)
+    panel.advance_captions(2)
+    assert panel.caption == ""
+    panel.rendered(0.3)
+    panel.advance_captions(2)
+    assert panel.caption == "Your payment"
+    panel.queue_caption("first", "Your payment was reversed.", 3)
+    panel.advance_captions(2.9)
+    assert panel.caption == "Your payment"
+    panel.advance_captions(3)
+    assert panel.caption.endswith("was reversed.")
+    panel.queue_caption("next", "Next answer", 4)
+    panel.advance_captions(4)
+    assert panel.caption != "Next answer"
+    panel.rendered(0.1)
+    panel.advance_captions(4)
+    assert panel.caption == "Next answer"
+    panel.reset_captions()
+    assert not panel.caption and not panel.pending and not panel.heard_segment
+
+
+@pytest.fixture
+def room(voice, monkeypatch):
+    room = Mock(connect=AsyncMock(), disconnect=AsyncMock())
+    monkeypatch.setattr(voice.rtc, "Room", lambda: room)
+    monkeypatch.setattr(voice, "room_credentials", lambda: {"url": "test", "token": "test"})
+    return room
+
+
+def test_missing_worker_never_opens_mic(voice, room, panel, monkeypatch):
+    monkeypatch.setattr(voice, "WORKER_TIMEOUT", 0.01)
+    mic = Mock()
+    monkeypatch.setattr(voice.sd, "RawInputStream", mic)
+    with pytest.raises(RuntimeError, match="Start the Wolf voice worker"):
+        asyncio.run(voice.conversation(panel))
+    mic.assert_not_called()
+    room.local_participant.publish_track.assert_not_called()
+    room.disconnect.assert_awaited_once()
+
+
+def test_silent_worker_releases_audio_and_room(voice, room, panel, monkeypatch):
+    handlers = {}
+    room.on.side_effect = lambda name, callback=None: lambda fn: handlers.update({name: fn})
+    room.local_participant.publish_track = AsyncMock()
+    source = Mock(aclose=AsyncMock())
+    monkeypatch.setattr(voice.rtc, "AudioSource", Mock(return_value=source))
+    monkeypatch.setattr(voice.rtc, "LocalAudioTrack", Mock())
+    monkeypatch.setattr(voice, "GREETING_TIMEOUT", 0.02)
+    stopped = asyncio.Event()
+
+    async def run_devices(source, panel):
+        try:
+            await asyncio.Event().wait()
+        finally:
+            stopped.set()
+
+    def subscribe(url, token):
+        track = SimpleNamespace(sid="audio", kind=voice.rtc.TrackKind.KIND_AUDIO)
+        agent = SimpleNamespace(kind=voice.rtc.ParticipantKind.PARTICIPANT_KIND_AGENT)
+        handlers["track_subscribed"](track, None, agent)
+
+    room.connect.side_effect = subscribe
+    audio = Mock(play=AsyncMock(), run=run_devices)
+    monkeypatch.setattr(voice, "DesktopAudio", lambda: audio)
+    with pytest.raises(RuntimeError, match="No reply audio"):
+        asyncio.run(voice.conversation(panel))
+    assert stopped.is_set()
+    source.aclose.assert_awaited_once()
+    room.disconnect.assert_awaited_once()
+
+
+def test_fast_stop_waits_for_native_connect_before_disconnect(voice, room, panel):
+    async def run():
+        started = asyncio.Event()
+        release = asyncio.Event()
+
+        async def connect(url, token):
+            started.set()
+            await release.wait()
+
+        room.connect.side_effect = connect
+        panel.toggle()
+        await asyncio.wait_for(started.wait(), 1)
+        task = panel.call
+        panel.toggle()
+        panel.toggle()
+        await asyncio.sleep(0)
+        room.disconnect.assert_not_called()
+        release.set()
+        with pytest.raises(asyncio.CancelledError):
+            await task
+        room.disconnect.assert_awaited_once()
+        assert panel.call is None
+
+    asyncio.run(run())
